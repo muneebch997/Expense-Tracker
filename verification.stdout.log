@@ -1,0 +1,44 @@
+
+D:\Expense tracker>if "Windows_NT" == "Windows_NT" setlocal
+
+D:\Expense tracker>set DIRNAME=D:\Expense tracker\.tools\gradle-9.3.1\bin\ 
+
+D:\Expense tracker>if "D:\Expense tracker\.tools\gradle-9.3.1\bin\" == "" set DIRNAME=. 
+
+D:\Expense tracker>set APP_BASE_NAME=gradle 
+
+D:\Expense tracker>set APP_HOME=D:\Expense tracker\.tools\gradle-9.3.1\bin\.. 
+
+D:\Expense tracker>for %i in ("D:\Expense tracker\.tools\gradle-9.3.1\bin\..") do set APP_HOME=%~fi 
+
+D:\Expense tracker>set APP_HOME=D:\Expense tracker\.tools\gradle-9.3.1 
+
+D:\Expense tracker>set DEFAULT_JVM_OPTS="-Xmx64m" "-Xms64m" "-javaagent:D:\Expense tracker\.tools\gradle-9.3.1/lib/agents/gradle-instrumentation-agent-9.3.1.jar" 
+
+D:\Expense tracker>if defined JAVA_HOME goto findJavaFromJavaHome 
+
+D:\Expense tracker>set JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-17.0.19.10-hotspot\ 
+
+D:\Expense tracker>set JAVA_EXE=C:\Program Files\Eclipse Adoptium\jdk-17.0.19.10-hotspot\/bin/java.exe 
+
+D:\Expense tracker>if exist "C:\Program Files\Eclipse Adoptium\jdk-17.0.19.10-hotspot\/bin/java.exe" goto execute 
+
+D:\Expense tracker>"C:\Program Files\Eclipse Adoptium\jdk-17.0.19.10-hotspot\/bin/java.exe" "-Xmx64m" "-Xms64m" "-javaagent:D:\Expense tracker\.tools\gradle-9.3.1/lib/agents/gradle-instrumentation-agent-9.3.1.jar"   "-Dorg.gradle.appname=gradle" -jar "D:\Expense tracker\.tools\gradle-9.3.1\lib\gradle-gradle-cli-main-9.3.1.jar" :app:testDebugUnitTest :app:assembleDebug --no-daemon --stacktrace 
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Calculating task graph as no cached configuration is available for tasks: :app:testDebugUnitTest :app:assembleDebug
+Configuration cache entry stored.
+
+D:\Expense tracker>if 1 EQU 0 goto mainEnd 
+
+D:\Expense tracker>rem Set variable GRADLE_EXIT_CONSOLE if you need the _script_ return code instead of 
+
+D:\Expense tracker>rem the _cmd.exe /c_ return code! 
+
+D:\Expense tracker>set EXIT_CODE=1 
+
+D:\Expense tracker>if 1 EQU 0 set EXIT_CODE=1 
+
+D:\Expense tracker>if not "" == "" exit 1 
+
+D:\Expense tracker>exit /b 1 

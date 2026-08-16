@@ -1,0 +1,6 @@
+{
+  "name": "Personal Expense Tracker",
+  "description": "100% Offline Personal Expense Tracker app featuring dashboard analytics, interactive charts, monthly calendar view, search & filters, custom categories, reports, and PDF/Excel export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
